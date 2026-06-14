@@ -50,7 +50,7 @@
   "dependencies": {
     "@actions/expressions": "^0.3.55",
     "cronstrue": "^2.21.0",
-    "yaml": "^2.0.0-8"
+    "yaml": "^2.9.0"
   },
   "engines": {
     "node": ">= 20"
