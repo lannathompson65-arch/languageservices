@@ -52,7 +52,7 @@
     "vscode-languageserver-textdocument": "^1.0.7",
     "vscode-languageserver-types": "^3.17.2",
     "vscode-uri": "^3.0.8",
-    "yaml": "^2.1.1"
+    "yaml": "^2.8.3"
   },
   "engines": {
     "node": ">= 20"
